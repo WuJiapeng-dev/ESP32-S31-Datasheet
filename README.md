@@ -26,7 +26,7 @@
 
 GitHub 单文件上限 100 MB，以下 3 个文件未上传（原文件仍在本地资料包中，未改动）：
 
-- `3. 程序源码/1，基础例程/basic__routines.zip`（388 MB）
+- `3. 程序源码/1，基础例程/basic__routines.zip`（370 MB，已改为上传解压目录）
 - `7. 软件开发工具/VSCodeUserSetup-x64-1.141.0.exe`（251 MB）
 - `7. 软件开发工具/VSCodeUserSetup-x64-1.141.0.zip`（251 MB）
 

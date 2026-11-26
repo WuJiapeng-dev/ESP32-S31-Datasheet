@@ -1,0 +1,31 @@
+SD 卡演示资源包说明（已解压上传）
+==================================
+
+19_music 与 21_video_player 两个实验用的「SD卡根目录所需文件.zip」已解压上传，不再保留压缩包，
+直接把这些文件拷到 SD 卡根目录即可（SD 卡根目录下就是 MUSIC/、VIDEO/、SYSTEM/ 这几个文件夹）。
+
+一、19_music/SD卡根目录所需文件（8 个文件，120.2 MB）
+  MUSIC/周杰伦-晴天.wav        45.39 MB
+  MUSIC/周笔畅-最美的期待.WAV  38.61 MB
+  MUSIC/Canon.wav             30.24 MB
+  SYSTEM/FONT/GBK32.FON        2.92 MB
+  SYSTEM/FONT/GBK24.FON        1.64 MB
+  SYSTEM/FONT/GBK16.FON        0.73 MB
+  SYSTEM/FONT/GBK12.FON        0.55 MB
+  SYSTEM/FONT/UNIGBK.BIN       0.17 MB
+  用法：插卡 → 烧 19_music 固件 → 按键选曲播放。字体是给中文显示用的，别删。
+
+二、21_video_player/SD卡根目录所需文件（9 个文件，252.2 MB）
+  VIDEO/野生生物_800x480_30帧.avi   177.70 MB  → 因超 GitHub 100 MB 限制，已拆成 2 个分卷
+  VIDEO/APT_800480_23帧.avi          66.00 MB
+  VIDEO/《功夫》片段_240160_10帧.avi  2.42 MB
+  SYSTEM/FONT/GBK32.FON  2.92 MB、GBK24.FON 1.64 MB、GBK16.FON 0.73 MB、GBK12.FON 0.55 MB、UNIGBK.BIN 0.17 MB
+
+三、分卷还原（Windows 自带命令即可，不需要 7-Zip）
+  在 VIDEO 目录下打开命令提示符，执行：
+      copy /b "野生生物_800x480_30帧.avi.part1"+"野生生物_800x480_30帧.avi.part2" "野生生物_800x480_30帧.avi"
+  合并后得到 177.70 MB 的完整视频；原来的两个 .partN 可以删掉。
+
+四、说明
+  · 拆卷只是为绕过 GitHub 单文件 100 MB 的上传限制，文件内容与原件逐字节一致（按顺序拼接即还原）。
+  · MUSIC 里含商业歌曲，仅供本地调试播放功能用，本仓库为 Private，请勿公开分发。
