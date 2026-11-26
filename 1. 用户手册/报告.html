@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>1. 用户手册 报告</title><style>
+:root{--c1:#0e6b5c;--c2:#12876f;--bg:#f6f8f7;--line:#dde5e2;--ink:#1f2a27;--muted:#5c6b66}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Microsoft YaHei","PingFang SC","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:32px 22px 64px}
+header{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;border-radius:16px;padding:26px 30px;margin-bottom:26px}
+header h1{margin:0 0 10px;font-size:26px;letter-spacing:.5px}
+header .meta{font-size:14px;opacity:.92;line-height:1.9}
+header .meta span{display:inline-block;margin-right:16px}
+nav.crumb{font-size:14px;margin:0 0 14px}
+nav.crumb a{color:var(--c2);text-decoration:none}
+section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin:0 0 22px}
+h2{font-size:19px;margin:0 0 14px;padding-left:11px;border-left:4px solid var(--c2);line-height:1.3}
+h3{font-size:16px;margin:22px 0 8px;color:var(--c1)}
+p{margin:10px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0 4px}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:#eef5f2;color:var(--c1);font-weight:600;white-space:nowrap}
+td.num{text-align:right;white-space:nowrap;color:var(--muted)}
+td.mono{font-family:Consolas,"Courier New",monospace;font-size:13px}
+ul{padding-left:22px;margin:10px 0}
+li{margin:5px 0}
+.note{background:#f3f8f6;border-left:4px solid var(--c2);padding:12px 16px;border-radius:8px;margin:14px 0;font-size:14px}
+.warn{background:#fdf6ec;border-left:4px solid #d68a1e;padding:12px 16px;border-radius:8px;margin:14px 0;font-size:14px}
+.file{border-top:1px dashed var(--line);padding:14px 0}
+.file:first-of-type{border-top:none}
+.file .t{font-weight:600;color:var(--c1);font-size:15px;word-break:break-all}
+.file .sub{font-size:12.5px;color:var(--muted);margin:3px 0 8px}
+.file p{margin:6px 0;font-size:14.5px}
+.cards{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.card{display:block;flex:1 1 220px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fbfdfc;transition:.15s}
+.card:hover{border-color:var(--c2);box-shadow:0 3px 12px rgba(18,135,111,.12)}
+.card b{color:var(--c1);font-size:15px;display:block;margin-bottom:4px}
+.card span{font-size:12.5px;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:12.5px;margin-top:26px}
+</style></head><body><div class="wrap"><nav class="crumb"><a href="../总索引.html">← 返回总索引</a></nav><header><h1>1. 用户手册 · 资料报告</h1><div class="meta"><span>文件 1 个</span><span>合计 4.97 MB</span><span>生成日期 2026-11-26</span></div></header><section><h2>一、这个文件夹是干什么的</h2><p>这是整套资料的总入口。59 页中文手册完整说明了 ESP32-S31 CB V1.1 小系统板的全部硬件资源、引脚一一对应的功能定义、电源特性，并给出从 VS Code 安装到下载程序的入门流程。<br>主控是 ESP32-S31-WROOM-3-N16R16V 模组（板载 PCB 天线，内置 ESP32-S31NRV16），RISC-V 32 位双核、最高 320 MHz，配 16 MB Flash + 16 MB PSRAM。板子尺寸 85 mm × 55 mm，双面沉金。</p><div class="note">本报告由资料包内容逐份阅读整理：PDF 提取文字正文，压缩包列出内部条目，示例代码与配置文件逐行核对；可执行程序（.exe）一律未运行，仅按文件名与官方说明判断用途。</div></section><section><h2>二、文件清单</h2><table><tr><th>文件</th><th>类型</th><th>大小</th><th>页数/条目</th></tr><tr><td class="mono">ESP32-S31 CB V1.1_用户手册_V1.0.pdf</td><td>PDF 文档</td><td class="num">4.97 MB</td><td class="num">59 页</td></tr></table></section><section><h2>三、逐个文件说明</h2><div class="file"><div class="t">ESP32-S31 CB V1.1_用户手册_V1.0.pdf</div><div class="sub">PDF 文档 · 4.97 MB · 59 页</div><p>手册主体，V1.0（2026-10-17 初版）。结构为：1 板卡配置（视图、贴片位号图、硬件资源总述与逐项说明、完整引脚分配表、电源特性）→ 2 硬件电路介绍（16 个功能块原理说明）→ 3 开发环境搭建（VS Code 安装、插件、ESP-IDF、编译下载）。
+第 1.5 节「引脚分配表」是全书最实用的部分：模组 99 个引脚逐个给出功能名与去向（例如 6 脚 IO2=I2S_MCLK、46 脚 IO37=LED_CTR、50 脚 IO39=TP_RST、70 脚 IO60=LCD_RST/DVP_RESET）。第 1.6 节给出实测功耗：跑马灯 48 mA / 0.24 W，4.3 寸 RGB 屏 + OV5640 445 mA / 2.225 W。</p></div></section><section><h2>四、关键参数速查</h2><table><tr><th>项目</th><th>参数 / 说明</th></tr><tr><td>主控模组</td><td>ESP32-S31-WROOM-3-N16R16V（内置 ESP32-S31NRV16，RISC-V 双核 320 MHz）</td></tr><tr><td>存储</td><td>320 KB ROM，16 MB Flash，16 MB PSRAM，512 KB HP SRAM + 32 KB LP SRAM</td></tr><tr><td>板卡尺寸</td><td>85 mm × 55 mm，双面沉金，4 个 M3 机械孔</td></tr><tr><td>供电</td><td>USB-C 5 V 输入；SY8089A1AAC（模组/外设 3.3 V）、RT9013-33GB（音频 3.3 V）；1.5 A 过流保险丝</td></tr><tr><td>实测电流/功耗</td><td>48 mA / 0.24 W（跑马灯）；445 mA / 2.225 W（4.3 寸 RGB + OV5640）</td></tr><tr><td>屏幕接口</td><td>40 PIN RGB（4.3/5.0/7.0 寸，LCD_CAM + PPA）；20 PIN SPI（2.4/3.5 寸，3 线或 4 线 SPI）</td></tr><tr><td>摄像头接口</td><td>18 PIN DVP，经 LCD_CAM 控制器</td></tr><tr><td>音频</td><td>ES8389 编解码（24 bit，8–192 kHz）+ 2×NS4150B 功放（左右声道）+ 2×MEMS 麦克风</td></tr><tr><td>其它资源</td><td>19 个引出 GPIO、3.3 V/5 V 电源引出、TF 卡座（SDIO，实测最大 256 GB）、CH343P USB 转串口、RGB LED、KEY0、RESET、USB-A（USB 2.0 HS OTG）</td></tr></table></section><section><h2>五、对开发有用的结论</h2><ul><li>屏幕、摄像头、触摸、音频四套接口全部复用同一颗模组的 IO，改动任何一个外设前必须先查第 1.5 节引脚表，否则会撞脚。</li><li>触摸 I2C（IO0=TP_SDA、IO1=TP_SCL）与 ES8389 的控制口（CDATA/CCLK）、摄像头 SCCB（SDA/SCL）是同一组总线，三者靠器件地址区分，初始化顺序要注意。</li><li>IO60 同时是 LCD_RST 与摄像头 RESET：RGB 屏和摄像头若都要单独复位，需评估共用一 pin 的时序冲突。</li><li>IO38 = BL_CTR 是 RGB 屏与 SPI 屏共用的背光脚，PWM 调光只需一路 LEDC。</li><li>16 位 RGB565 模式下低位是「借线」的：R0/R1 复用 R5/R6 脚、G0/G1 复用 G6/G7 脚、B0–B2 复用 B5–B7 脚，这是本板 40 PIN 只走 16 位色的原因。</li><li>KEY0 接 IO61（BOOT）：按住 KEY0 再按 RESET 进入 Joint Download Boot，是救砖/强刷的入口。</li></ul></section><footer>ESP32-S31 CB V1.1 小系统板资料库 · 报告生成日期 2026-11-26 · 资料版权归原厂/原公司所有</footer></div></body></html>

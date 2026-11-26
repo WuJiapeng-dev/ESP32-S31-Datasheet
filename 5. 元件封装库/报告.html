@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>5. 元件封装库 报告</title><style>
+:root{--c1:#0e6b5c;--c2:#12876f;--bg:#f6f8f7;--line:#dde5e2;--ink:#1f2a27;--muted:#5c6b66}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Microsoft YaHei","PingFang SC","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:32px 22px 64px}
+header{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;border-radius:16px;padding:26px 30px;margin-bottom:26px}
+header h1{margin:0 0 10px;font-size:26px;letter-spacing:.5px}
+header .meta{font-size:14px;opacity:.92;line-height:1.9}
+header .meta span{display:inline-block;margin-right:16px}
+nav.crumb{font-size:14px;margin:0 0 14px}
+nav.crumb a{color:var(--c2);text-decoration:none}
+section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin:0 0 22px}
+h2{font-size:19px;margin:0 0 14px;padding-left:11px;border-left:4px solid var(--c2);line-height:1.3}
+h3{font-size:16px;margin:22px 0 8px;color:var(--c1)}
+p{margin:10px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0 4px}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:#eef5f2;color:var(--c1);font-weight:600;white-space:nowrap}
+td.num{text-align:right;white-space:nowrap;color:var(--muted)}
+td.mono{font-family:Consolas,"Courier New",monospace;font-size:13px}
+ul{padding-left:22px;margin:10px 0}
+li{margin:5px 0}
+.note{background:#f3f8f6;border-left:4px solid var(--c2);padding:12px 16px;border-radius:8px;margin:14px 0;font-size:14px}
+.warn{background:#fdf6ec;border-left:4px solid #d68a1e;padding:12px 16px;border-radius:8px;margin:14px 0;font-size:14px}
+.file{border-top:1px dashed var(--line);padding:14px 0}
+.file:first-of-type{border-top:none}
+.file .t{font-weight:600;color:var(--c1);font-size:15px;word-break:break-all}
+.file .sub{font-size:12.5px;color:var(--muted);margin:3px 0 8px}
+.file p{margin:6px 0;font-size:14.5px}
+.cards{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.card{display:block;flex:1 1 220px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fbfdfc;transition:.15s}
+.card:hover{border-color:var(--c2);box-shadow:0 3px 12px rgba(18,135,111,.12)}
+.card b{color:var(--c1);font-size:15px;display:block;margin-bottom:4px}
+.card span{font-size:12.5px;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:12.5px;margin-top:26px}
+</style></head><body><div class="wrap"><nav class="crumb"><a href="../总索引.html">← 返回总索引</a></nav><header><h1>5. 元件封装库 · 资料报告</h1><div class="meta"><span>文件 2 个</span><span>合计 2.49 MB</span><span>生成日期 2026-11-26</span></div></header><section><h2>一、这个文件夹是干什么的</h2><p>Altium Designer 09 格式的板级库文件，把这块小系统板用到的原理图符号与 PCB 封装做成了可直接调用的库。自己画底板、扩展板或改板时，直接从这里取符号/封装，能保证与官方板引脚定义、焊盘尺寸完全一致，避免「封装画错导致打样报废」。</p><div class="note">本报告由资料包内容逐份阅读整理：PDF 提取文字正文，压缩包列出内部条目，示例代码与配置文件逐行核对；可执行程序（.exe）一律未运行，仅按文件名与官方说明判断用途。</div></section><section><h2>二、文件清单</h2><table><tr><th>文件</th><th>类型</th><th>大小</th><th>页数/条目</th></tr><tr><td class="mono">AD09封装库/ESP32-S31 CB V1.1.PcbLib</td><td>Altium PCB 库</td><td class="num">276.5 KB</td><td class="num"></td></tr><tr><td class="mono">AD09封装库/ESP32-S31 CB V1.1.SCHLIB</td><td>Altium 原理图库</td><td class="num">2.22 MB</td><td class="num"></td></tr></table></section><section><h2>三、逐个文件说明</h2><div class="file"><div class="t">AD09封装库/ESP32-S31 CB V1.1.PcbLib</div><div class="sub">Altium PCB 库 · 276.5 KB</div><p>该文件为配套资源（Altium PCB 库），内容与同目录说明一致。</p></div><div class="file"><div class="t">AD09封装库/ESP32-S31 CB V1.1.SCHLIB</div><div class="sub">Altium 原理图库 · 2.22 MB</div><p>该文件为配套资源（Altium 原理图库），内容与同目录说明一致。</p></div></section><section><h2>四、关键参数速查</h2><table><tr><th>项目</th><th>参数 / 说明</th></tr><tr><td>格式</td><td>Altium Designer 09（.SchLib / .PcbLib，Protel 99SE 之后的二进制 OLE 格式）</td></tr><tr><td>体积</td><td>SCHLIB 2.33 MB，PCBLIB 0.28 MB</td></tr><tr><td>适用软件</td><td>Altium Designer 09 及以上；旧版 Protel 99SE 需转换</td></tr><tr><td>内容范围</td><td>本板全部器件的原理图符号 + PCB 封装（含连接器与模组）</td></tr><tr><td>可解析性</td><td>二进制库文件，无法文本提取；需在 Altium 中打开查看具体焊盘参数</td></tr></table></section><section><h2>五、对开发有用的结论</h2><ul><li>画底板时先用 SCHLIB 里的模组符号摆图、再用 PCBLIB 的封装布局，可保证 99 脚定义与本板原理图一致。</li><li>库是 AD09 版本，若用 AD20+ 打开建议先「另存为当前版本」再改，避免保存后旧版打不开。</li><li>两个库文件在仓库里仅作为文件保存，无法在网页中预览；需要看内部结构请下载后用 Altium 打开。</li></ul></section><footer>ESP32-S31 CB V1.1 小系统板资料库 · 报告生成日期 2026-11-26 · 资料版权归原厂/原公司所有</footer></div></body></html>

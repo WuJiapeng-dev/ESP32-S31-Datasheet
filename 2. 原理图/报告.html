@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2. 原理图 报告</title><style>
+:root{--c1:#0e6b5c;--c2:#12876f;--bg:#f6f8f7;--line:#dde5e2;--ink:#1f2a27;--muted:#5c6b66}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Microsoft YaHei","PingFang SC","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:32px 22px 64px}
+header{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;border-radius:16px;padding:26px 30px;margin-bottom:26px}
+header h1{margin:0 0 10px;font-size:26px;letter-spacing:.5px}
+header .meta{font-size:14px;opacity:.92;line-height:1.9}
+header .meta span{display:inline-block;margin-right:16px}
+nav.crumb{font-size:14px;margin:0 0 14px}
+nav.crumb a{color:var(--c2);text-decoration:none}
+section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin:0 0 22px}
+h2{font-size:19px;margin:0 0 14px;padding-left:11px;border-left:4px solid var(--c2);line-height:1.3}
+h3{font-size:16px;margin:22px 0 8px;color:var(--c1)}
+p{margin:10px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0 4px}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:#eef5f2;color:var(--c1);font-weight:600;white-space:nowrap}
+td.num{text-align:right;white-space:nowrap;color:var(--muted)}
+td.mono{font-family:Consolas,"Courier New",monospace;font-size:13px}
+ul{padding-left:22px;margin:10px 0}
+li{margin:5px 0}
+.note{background:#f3f8f6;border-left:4px solid var(--c2);padding:12px 16px;border-radius:8px;margin:14px 0;font-size:14px}
+.warn{background:#fdf6ec;border-left:4px solid #d68a1e;padding:12px 16px;border-radius:8px;margin:14px 0;font-size:14px}
+.file{border-top:1px dashed var(--line);padding:14px 0}
+.file:first-of-type{border-top:none}
+.file .t{font-weight:600;color:var(--c1);font-size:15px;word-break:break-all}
+.file .sub{font-size:12.5px;color:var(--muted);margin:3px 0 8px}
+.file p{margin:6px 0;font-size:14.5px}
+.cards{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.card{display:block;flex:1 1 220px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fbfdfc;transition:.15s}
+.card:hover{border-color:var(--c2);box-shadow:0 3px 12px rgba(18,135,111,.12)}
+.card b{color:var(--c1);font-size:15px;display:block;margin-bottom:4px}
+.card span{font-size:12.5px;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:12.5px;margin-top:26px}
+</style></head><body><div class="wrap"><nav class="crumb"><a href="../总索引.html">← 返回总索引</a></nav><header><h1>2. 原理图 · 资料报告</h1><div class="meta"><span>文件 3 个</span><span>合计 1.15 MB</span><span>生成日期 2026-11-26</span></div></header><section><h2>一、这个文件夹是干什么的</h2><p>板卡原始原理图（4 页 A3）加正/背面贴片位号图，是维修、改板、核对网络名的最终依据。原理图 PDF 带完整文字层，网络标号可搜索、可复制；两张位号图是纯矢量图（无文字层），用于对照实物找元件位置。</p><div class="note">本报告由资料包内容逐份阅读整理：PDF 提取文字正文，压缩包列出内部条目，示例代码与配置文件逐行核对；可执行程序（.exe）一律未运行，仅按文件名与官方说明判断用途。</div></section><section><h2>二、文件清单</h2><table><tr><th>文件</th><th>类型</th><th>大小</th><th>页数/条目</th></tr><tr><td class="mono">ESP32-S31 CB V1.1_SCH.pdf</td><td>PDF 文档</td><td class="num">914.8 KB</td><td class="num">4 页</td></tr><tr><td class="mono">ESP32-S31 CB V1.1_正面位号图.pdf</td><td>PDF 文档</td><td class="num">207.7 KB</td><td class="num">1 页</td></tr><tr><td class="mono">ESP32-S31 CB V1.1_背面位号图.pdf</td><td>PDF 文档</td><td class="num">56.8 KB</td><td class="num">1 页</td></tr></table></section><section><h2>三、逐个文件说明</h2><div class="file"><div class="t">ESP32-S31 CB V1.1_SCH.pdf</div><div class="sub">PDF 文档 · 914.8 KB · 4 页</div><p>4 页原理图，设计日期 2026-9-17。第 1 页：模组 U1 全部 99 脚、TF 卡座（SDIO 4 线 + CMD/CLK）、19 路 GPIO 引出排针 P1、5 V/3.3 V 引出 P2、BOOT 与复位按键；第 2～4 页依次为 RGB 40 PIN 与 SPI 20 PIN 屏接口、DVP 18 PIN 与音频（ES8389、NS4150B×2、MEMS MIC×2）、电源（SY8089、RT9013）与 USB（CH343P 转串口、USB-A OTG）。
+可读出的关键网络：LCD_B3…B7 / LCD_G2…G7 / LCD_R3…R7 / LCD_PCLK / LCD_DEN / LCD_HSYNC / LCD_VSYNC、DVP_D0…D7 / DVP_PCLK / DVP_HSYNC / DVP_VSYNC、I2S_MCLK/SCLK/LRCK/DSDIN/SDOUT、TP_SDA/SCL/INT/RST、LED_CTR、BL_CTR、LCD_RST、CCLK/CDATA、SPI_CS/SCK/MOSI/MISO、SD_D0…D3/CLK/CMD、USB_DP/DM。</p></div><div class="file"><div class="t">ESP32-S31 CB V1.1_正面位号图.pdf</div><div class="sub">PDF 文档 · 207.7 KB · 1 页</div><p>单页正面丝印/位号图（矢量图，无文字层），用于在实物正面快速定位 U1 模组、屏接口、按键、LED、麦克风等器件位号。</p></div><div class="file"><div class="t">ESP32-S31 CB V1.1_背面位号图.pdf</div><div class="sub">PDF 文档 · 56.8 KB · 1 页</div><p>单页背面位号图（矢量图，无文字层），对应 TF 卡座、SPI 屏接口、USB-A、电源芯片所在面。</p></div></section><section><h2>四、关键参数速查</h2><table><tr><th>项目</th><th>参数 / 说明</th></tr><tr><td>图纸页数</td><td>原理图 4 页 A3；位号图正/背各 1 页</td></tr><tr><td>设计日期</td><td>2026-9-17（与硬件版本 V1.1 对应）</td></tr><tr><td>串口上拉/限流</td><td>IO0、IO1 侧有 4.7 K 上拉（R1、R2）；SPI 与 RGB 数据线串 22 R（R62–R68）用于抑制过冲/EMI</td></tr><tr><td>可选 0 R 跳线</td><td>R52–R61 等 0 Ω 电阻用于把 SPI 屏信号与 RGB 屏信号分配到不同模组 IO，改屏类型时按表贴/不贴切换</td></tr><tr><td>电源网络</td><td>SYS_5V（USB 5 V）→ SY8089A1AAC → ESP_3V3（模组/外设）；SYS_5V → RT9013-33GB → 音频 3.3 V；SY8089 的 EN 经 10 K 接 5 V，上电即启动</td></tr><tr><td>USB</td><td>CH343P 实现 USB↔UART，DTR/RTS 自动控制 ESP_EN 与 BOOT，实现一键下载；USB-A 口直连模组 USB_DP/DM（高速 OTG）</td></tr></table></section><section><h2>五、对开发有用的结论</h2><ul><li>改板或飞线前先按网络名在 SCH.pdf 里搜索（如 LCD_R7、DVP_D3），可直接定位到模组脚号与连接器脚号，避免看位号图猜。</li><li>屏接口的 0 Ω 电阻阵是「一板多屏」的关键：换 RGB 屏/SPI 屏时不是改代码就行，还要确认这些 0 R 的贴装组合与目标 IO 一致。</li><li>USB 供电口（PWR）默认只供电不通信；要 USB 通信必须用标号 COM 的 USB-C 或背面 USB-A。</li><li>RGB LED 与背光都走单 IO 控制（IO37 / IO38），原理图上没有额外驱动管，说明电流由模组 IO 直驱或经板上三极管，改亮度请用 PWM 而非加大电流。</li></ul></section><footer>ESP32-S31 CB V1.1 小系统板资料库 · 报告生成日期 2026-11-26 · 资料版权归原厂/原公司所有</footer></div></body></html>

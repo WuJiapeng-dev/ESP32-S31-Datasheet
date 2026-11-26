@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>6. 开发板结构图 报告</title><style>
+:root{--c1:#0e6b5c;--c2:#12876f;--bg:#f6f8f7;--line:#dde5e2;--ink:#1f2a27;--muted:#5c6b66}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Microsoft YaHei","PingFang SC","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:32px 22px 64px}
+header{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;border-radius:16px;padding:26px 30px;margin-bottom:26px}
+header h1{margin:0 0 10px;font-size:26px;letter-spacing:.5px}
+header .meta{font-size:14px;opacity:.92;line-height:1.9}
+header .meta span{display:inline-block;margin-right:16px}
+nav.crumb{font-size:14px;margin:0 0 14px}
+nav.crumb a{color:var(--c2);text-decoration:none}
+section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin:0 0 22px}
+h2{font-size:19px;margin:0 0 14px;padding-left:11px;border-left:4px solid var(--c2);line-height:1.3}
+h3{font-size:16px;margin:22px 0 8px;color:var(--c1)}
+p{margin:10px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0 4px}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:#eef5f2;color:var(--c1);font-weight:600;white-space:nowrap}
+td.num{text-align:right;white-space:nowrap;color:var(--muted)}
+td.mono{font-family:Consolas,"Courier New",monospace;font-size:13px}
+ul{padding-left:22px;margin:10px 0}
+li{margin:5px 0}
+.note{background:#f3f8f6;border-left:4px solid var(--c2);padding:12px 16px;border-radius:8px;margin:14px 0;font-size:14px}
+.warn{background:#fdf6ec;border-left:4px solid #d68a1e;padding:12px 16px;border-radius:8px;margin:14px 0;font-size:14px}
+.file{border-top:1px dashed var(--line);padding:14px 0}
+.file:first-of-type{border-top:none}
+.file .t{font-weight:600;color:var(--c1);font-size:15px;word-break:break-all}
+.file .sub{font-size:12.5px;color:var(--muted);margin:3px 0 8px}
+.file p{margin:6px 0;font-size:14.5px}
+.cards{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.card{display:block;flex:1 1 220px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fbfdfc;transition:.15s}
+.card:hover{border-color:var(--c2);box-shadow:0 3px 12px rgba(18,135,111,.12)}
+.card b{color:var(--c1);font-size:15px;display:block;margin-bottom:4px}
+.card span{font-size:12.5px;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:12.5px;margin-top:26px}
+</style></head><body><div class="wrap"><nav class="crumb"><a href="../总索引.html">← 返回总索引</a></nav><header><h1>6. 开发板结构图 · 资料报告</h1><div class="meta"><span>文件 1 个</span><span>合计 197.6 KB</span><span>生成日期 2026-11-26</span></div></header><section><h2>一、这个文件夹是干什么的</h2><p>板卡的机械结构图（外形尺寸图），单页矢量 PDF。用于做外壳、亚克力支架、结构件开孔，以及确认接口位置与安装孔间距。该 PDF 无文字层（纯图形），尺寸需在 CAD/看图软件里量取或用下方手册数据对照。</p><div class="note">本报告由资料包内容逐份阅读整理：PDF 提取文字正文，压缩包列出内部条目，示例代码与配置文件逐行核对；可执行程序（.exe）一律未运行，仅按文件名与官方说明判断用途。</div></section><section><h2>二、文件清单</h2><table><tr><th>文件</th><th>类型</th><th>大小</th><th>页数/条目</th></tr><tr><td class="mono">ESP32-S31 CB V1.1_结构图.PDF</td><td>PDF 文档</td><td class="num">197.6 KB</td><td class="num">1 页</td></tr></table></section><section><h2>三、逐个文件说明</h2><div class="file"><div class="t">ESP32-S31 CB V1.1_结构图.PDF</div><div class="sub">PDF 文档 · 197.6 KB · 1 页</div><p>单页结构图：板框外形、四个 M3 安装孔位、各连接器（USB-C、USB-A、40 PIN RGB 座、20 PIN SPI 座、18 PIN DVP 座、TF 卡座、喇叭座、按键、RGB LED）的相对位置与朝向。图形为矢量线条，未嵌文字尺寸标注层，pypdf 提取仅 16 字符。</p></div></section><section><h2>四、关键参数速查</h2><table><tr><th>项目</th><th>参数 / 说明</th></tr><tr><td>文件</td><td>1 页 PDF，0.20 MB，纯矢量图形（无文字层）</td></tr><tr><td>板卡外形</td><td>85 mm × 55 mm（数据来自用户手册第 2 页）</td></tr><tr><td>安装孔</td><td>4 × M3，位于板四角（可装 M3 铜柱）</td></tr><tr><td>接口朝向</td><td>USB-C（COM 串口）与 USB-C（PWR 供电）、USB-A 分列板边；RGB 40 PIN 与 SPI 20 PIN 座为排针/排母直插</td></tr></table></section><section><h2>五、对开发有用的结论</h2><ul><li>做外壳时以本图板框为基准，先确认 4 个 M3 孔的中心距，再留 USB 与排线开口。</li><li>图为无文字层矢量图，取精确尺寸建议用 AutoCAD/Adobe Illustrator 打开量取，或直接问原厂要 STEP/DXF。</li><li>排线座较高，外壳内腔厚度建议留 ≥ 12 mm，避免压到 40 PIN 排线。</li></ul></section><footer>ESP32-S31 CB V1.1 小系统板资料库 · 报告生成日期 2026-11-26 · 资料版权归原厂/原公司所有</footer></div></body></html>
