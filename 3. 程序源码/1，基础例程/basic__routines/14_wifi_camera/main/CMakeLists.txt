@@ -1,0 +1,21 @@
+idf_component_register(
+                        SRC_DIRS
+                            "."
+                            "APP/DVP_CAM"
+                            "APP/WIFI_STREAM"
+                        INCLUDE_DIRS
+                            "."
+                            "APP/DVP_CAM"
+                            "APP/WIFI_STREAM"
+                        REQUIRES
+                            esp_wifi
+                            esp_http_server
+                            esp_netif
+                            esp_event
+                            esp_driver_i2c
+                            esp_driver_jpeg
+                            esp_timer
+                            nvs_flash
+                            espressif__esp_video
+                            BSP
+                        )

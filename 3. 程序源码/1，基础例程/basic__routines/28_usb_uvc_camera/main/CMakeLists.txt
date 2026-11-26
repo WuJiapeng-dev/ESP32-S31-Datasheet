@@ -1,0 +1,15 @@
+idf_component_register(
+                        SRC_DIRS
+                            "."
+                            "APP/DVP_CAM"
+                            "APP/USB_UVC"
+                        INCLUDE_DIRS
+                            "."
+                            "APP/DVP_CAM"
+                            "APP/USB_UVC"
+                        REQUIRES
+                            nvs_flash
+                            esp_timer
+                            usb_device_uvc
+                            BSP
+                        )

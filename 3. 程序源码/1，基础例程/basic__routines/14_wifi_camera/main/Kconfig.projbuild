@@ -1,0 +1,15 @@
+menu "Example Configuration"
+
+    config EXAMPLE_WIFI_SSID
+        string "WiFi SSID"
+        default "waiken-smart"
+        help
+            WiFi路由器的SSID名称。
+
+    config EXAMPLE_WIFI_PASSWORD
+        string "WiFi Password"
+        default "a123b456c"
+        help
+            WiFi路由器的密码，留空表示开放网络。
+
+endmenu

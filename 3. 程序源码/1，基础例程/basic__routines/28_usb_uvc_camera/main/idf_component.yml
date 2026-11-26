@@ -1,0 +1,12 @@
+## IDF Component Manager Manifest File
+dependencies:
+  espressif/esp_sccb_intf:
+    path: ../managed_components/espressif__esp_sccb_intf
+  espressif/esp_video:
+    path: ../managed_components/espressif__esp_video
+  espressif/esp_cam_sensor:
+    path: ../managed_components/espressif__esp_cam_sensor
+  espressif/usb_device_uvc: ^1.3.1
+  idf:
+    version: '>=5.3'
+  espressif/led_strip: ^3.0.1

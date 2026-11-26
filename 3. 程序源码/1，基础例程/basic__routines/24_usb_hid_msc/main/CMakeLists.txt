@@ -1,0 +1,9 @@
+idf_component_register(
+    SRC_DIRS
+        "."
+        "APP/HID_MSC"
+    INCLUDE_DIRS
+        "."
+        "APP"
+        "APP/HID_MSC"
+        )

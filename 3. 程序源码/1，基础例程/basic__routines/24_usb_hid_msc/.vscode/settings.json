@@ -1,0 +1,36 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.adapterTargetName": "esp32s31",
+  "idf.customExtraPaths": "C:\\Espressif\\tools\\xtensa-esp-elf-gdb\\17.1_20260402\\xtensa-esp-elf-gdb\\bin;C:\\Espressif\\tools\\riscv32-esp-elf-gdb\\17.1_20260402\\riscv32-esp-elf-gdb\\bin;C:\\Espressif\\tools\\xtensa-esp-elf\\esp-15.2.0_20251204\\xtensa-esp-elf\\bin;C:\\Espressif\\tools\\riscv32-esp-elf\\esp-15.2.0_20251204\\riscv32-esp-elf\\bin;C:\\Espressif\\tools\\esp32ulp-elf\\2.38_20240113\\esp32ulp-elf\\bin;C:\\Espressif\\tools\\cmake\\4.0.3\\bin;C:\\Espressif\\tools\\openocd-esp32\\v0.12.0-esp32-20260703\\openocd-esp32\\bin;C:\\Espressif\\tools\\ninja\\1.12.1;C:\\Espressif\\tools\\idf-exe\\1.0.3;C:\\Espressif\\tools\\ccache\\4.12.1\\ccache-4.12.1-windows-x86_64;C:\\Espressif\\tools\\dfu-util\\0.11\\dfu-util-0.11-win64;C:\\Espressif\\tools\\esp-rom-elfs\\20241011",
+  "idf.customExtraVars": {
+    "OPENOCD_SCRIPTS": "C:\\Espressif\\tools\\openocd-esp32\\v0.12.0-esp32-20260703\\openocd-esp32\\share\\openocd\\scripts",
+    "IDF_CCACHE_ENABLE": "1",
+    "ESP_ROM_ELF_DIR": "C:\\Espressif\\tools\\esp-rom-elfs\\20241011\\",
+    "IDF_TARGET": "esp32s31"
+  },
+  "idf.openOcdConfigs": [
+    "board/esp32s31-builtin.cfg"
+  ],
+  "idf.portWin": "COM34",
+  "idf.pythonBinPathWin": "C:\\Espressif\\python_env\\idf6.1_py3.11_env\\Scripts\\python.exe",
+  "files.associations": {
+    "freertos.h": "c",
+    "esp_log.h": "c",
+    "stdio.h": "c",
+    "led.h": "c",
+    "key.h": "c"
+  },
+  "idf.flashType": "UART",
+  "C_Cpp.errorSquiggles": "disabled",
+  "files.autoGuessEncoding": true,
+  "idf.gitPathWin": "C:\\Espressif\\tools\\idf-git\\2.39.2\\cmd\\git.exe",
+  "clangd.path": "C:\\Espressif\\tools\\esp-clangd\\esp-21.1.3_20260408\\esp-clangd\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=d:\\Project\\ESP32-S31\\basic__routines-new\\24_usb_sd_u\\build"
+  ],
+  "idf.currentSetup": "D:\\ESP32-IDF-V6.1.0\\.espressif\\v6.1\\esp-idf",
+  "idf.toolsPathWin": "C:\\Espressif",
+  "idf.port": "COM6"
+}

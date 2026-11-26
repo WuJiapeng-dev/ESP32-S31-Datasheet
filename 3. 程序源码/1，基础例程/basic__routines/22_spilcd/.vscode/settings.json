@@ -1,0 +1,37 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.adapterTargetName": "esp32p4",
+  "idf.customExtraPaths": "d:\\Soft_APP\\Espressif\\tools\\tools\\xtensa-esp-elf-gdb\\14.2_20240403\\xtensa-esp-elf-gdb\\bin;d:\\Soft_APP\\Espressif\\tools\\tools\\riscv32-esp-elf-gdb\\14.2_20240403\\riscv32-esp-elf-gdb\\bin;d:\\Soft_APP\\Espressif\\tools\\tools\\xtensa-esp-elf\\esp-13.2.0_20240530\\xtensa-esp-elf\\bin;d:\\Soft_APP\\Espressif\\tools\\tools\\riscv32-esp-elf\\esp-13.2.0_20240530\\riscv32-esp-elf\\bin;d:\\Soft_APP\\Espressif\\tools\\tools\\esp32ulp-elf\\2.38_20240113\\esp32ulp-elf\\bin;d:\\Soft_APP\\Espressif\\tools\\tools\\cmake\\3.24.0\\bin;d:\\Soft_APP\\Espressif\\tools\\tools\\openocd-esp32\\v0.12.0-esp32-20240726\\openocd-esp32\\bin;d:\\Soft_APP\\Espressif\\tools\\tools\\ninja\\1.11.1;d:\\Soft_APP\\Espressif\\tools\\tools\\idf-exe\\1.0.3;d:\\Soft_APP\\Espressif\\tools\\tools\\ccache\\4.8\\ccache-4.8-windows-x86_64;d:\\Soft_APP\\Espressif\\tools\\tools\\dfu-util\\0.11\\dfu-util-0.11-win64;d:\\Soft_APP\\Espressif\\tools\\tools\\esp-rom-elfs\\20240305",
+  "idf.customExtraVars": {
+    "OPENOCD_SCRIPTS": "d:\\Soft_APP\\Espressif\\tools\\tools\\openocd-esp32\\v0.12.0-esp32-20240726/openocd-esp32/share/openocd/scripts",
+    "IDF_CCACHE_ENABLE": "1",
+    "ESP_ROM_ELF_DIR": "d:\\Soft_APP\\Espressif\\tools\\tools\\esp-rom-elfs\\20240305/",
+    "IDF_TARGET": "esp32s31"
+  },
+  "idf.openOcdConfigs": [
+    "board/esp32s31-builtin.cfg"
+  ],
+  "idf.portWin": "COM34",
+  "idf.pythonBinPathWin": "d:\\Soft_APP\\Espressif\\tools\\python_env\\idf5.4_py3.11_env\\Scripts\\python.exe",
+  "files.associations": {
+    "freertos.h": "c",
+    "esp_log.h": "c",
+    "stdio.h": "c",
+    "led.h": "c",
+    "key.h": "c",
+    "touch.h": "c",
+    "spilcd.h": "c"
+  },
+  "idf.flashType": "UART",
+  "C_Cpp.errorSquiggles": "disabled",
+  "files.autoGuessEncoding": true,
+  "idf.gitPathWin": "d:\\Soft_APP\\Espressif\\tools\\tools\\idf-git\\2.39.2\\cmd\\git.exe",
+  "clangd.path": "D:\\soft\\ESP32\\Espressif\\tools\\esp-clangd\\esp-21.1.3_20260408\\esp-clangd\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=d:\\Project\\ESP32-S31\\basic__routines\\spilcd_touch_screen\\build"
+  ],
+  "idf.currentSetup": "D:\\ESP32-IDF-V6.1.0\\.espressif\\v6.1\\esp-idf",
+  "idf.port": "COM6"
+}

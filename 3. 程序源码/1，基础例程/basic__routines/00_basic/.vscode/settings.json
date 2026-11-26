@@ -1,0 +1,22 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "d:\\ESP32-IDF-V6.1.0\\.espressif\\v6.1\\esp-idf",
+  "idf.pythonInstallPath": "c:\\Espressif\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32s31-builtin.cfg"
+  ],
+  "idf.portWin": "COM34",
+  "idf.toolsPathWin": "C:/Espressif",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s31"
+  },
+  "clangd.path": "C:\\Espressif\\tools\\esp-clangd\\esp-21.1.3_20260408\\esp-clangd\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=c:\\Users\\TEST\\Desktop\\S31\\00_basic\\build"
+  ],
+  "idf.flashType": "UART",
+  "idf.currentSetup": "D:\\ESP32-IDF-V6.1.0\\.espressif\\v6.1\\esp-idf",
+  "idf.port": "COM34"
+}

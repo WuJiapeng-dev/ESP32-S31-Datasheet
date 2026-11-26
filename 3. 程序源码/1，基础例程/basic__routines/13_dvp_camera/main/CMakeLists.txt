@@ -1,0 +1,14 @@
+idf_component_register(
+                        SRC_DIRS
+                            "."
+                            "APP/DVP_CAM"
+                        INCLUDE_DIRS
+                            "."
+                            "APP/DVP_CAM"
+                        REQUIRES
+                            nvs_flash
+                            esp_lcd
+                            esp_driver_ppa
+                            esp_mm
+                            BSP
+                        )
